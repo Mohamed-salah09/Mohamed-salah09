@@ -23,16 +23,6 @@ Currently learning, building projects, and sharpening my problem-solving skills.
 
 ---
 
-## 🧭 About Me
-
-- 🎓 Computer Science student at **Cairo University**
-- 🛠️ Focused on **backend development** and **DevOps** fundamentals
-- 🧮 Building a strong base in **data structures, algorithms, and operating systems**
-- 🌱 Always learning by building: every project here is a step forward
-- 📫 Open to collaboration, internships, and learning opportunities. Reach me via the links above
-
----
-
 ## 🧰 Tech & Tools
 
 <p>
@@ -49,9 +39,9 @@ Currently learning, building projects, and sharpening my problem-solving skills.
 <div align="center">
 
 <img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohamed-salah09&layout=compact&theme=transparent&hide_border=true&langs_count=10&card_width=400"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohamed-salah09&layout=donut-vertical&theme=transparent&hide_border=true&langs_count=10&card_width=350"
   alt="Top Languages"
-  width="400"
+  width="350"
 />
 
 <sub>Top languages, automatically updated from my public GitHub repositories.</sub>
